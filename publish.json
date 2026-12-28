@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "version": "20261228_2222",
+  "name": "制造工厂人员信息工作台_手机快照_20261228_2222.html",
+  "time": "2026-12-28 22:22:56",
+  "size": 3249948,
+  "sha256": "ea5e17bab964569a4bc2d57e2cdd5171bb3de3b5a338009aa07007c780f27e2c",
+  "enc_algo": "AES-256-GCM",
+  "enc_size": 3249976,
+  "enc_sha256": "e03199333951a883860404e35f1d0d32f5d87c96c9014ad33fe126acaec91568",
+  "chunks": 8,
+  "chunk_size": 409600,
+  "repo": "yinkang-vault/snapshot-endpoint",
+  "branch": "main"
+}
