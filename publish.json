@@ -7,7 +7,7 @@
   "sha256": "985b5f813ea2273f858e94ba03364d6d19d99ed289ac09077c6d9eb310a39604",
   "enc_algo": "AES-256-GCM",
   "enc_size": 4894143,
-  "enc_sha256": "1fb82f3616f5e0ddeade13e6bf66aa4ae731059245feb0d5c0ff20485d94df69",
+  "enc_sha256": "2f399bdd4c353d8856eaa15318ace8dbac840f20c45bf5b521897b9860d134b9",
   "chunks": 24,
   "chunk_size": 204800,
   "repo": "yinkang-vault/snapshot-endpoint",
